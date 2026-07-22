@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FabricSense AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🧵 <span>FabricSense AI</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>AI Powered Fabric Defect Detection</h1>
+
+            <p>
+                Upload a fabric image and instantly detect defects using
+                Artificial Intelligence and Computer Vision.
+            </p>
+
+            <form action="/predict" method="POST" enctype="multipart/form-data">
+
+                <div class="upload-row">
+
+                    <input
+                        type="file"
+                        name="image"
+                        id="imageInput"
+                        required
+                    >
+
+                    <button type="submit">
+                        Detect Defects
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <!-- Replace hero.png with your image -->
+
+            <img src="{{ url_for('static', filename='hero.png') }}"
+                 alt="Fabric">
+
+        </div>
+
+    </section>
+
+
+    <!-- Feature Cards -->
+
+    <section id="features" class="features">
+
+        <div class="card">
+
+            <div class="icon">⚡</div>
+
+            <h3>Fast Detection</h3>
+
+            <p>
+                Detect fabric defects within seconds using AI.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">🎯</div>
+
+            <h3>Accurate Results</h3>
+
+            <p>
+                High-confidence prediction with defect localization.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">📄</div>
+
+            <h3>Inspection Reports</h3>
+
+            <p>
+                Generate quality inspection results automatically.
+            </p>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

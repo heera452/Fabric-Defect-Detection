@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detection Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🧵 <span>FabricSense AI</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+        </ul>
+
+    </nav>
+
+
+    <div class="result-container">
+
+        <h1>Detection Completed ✅</h1>
+
+        <p>
+            The uploaded fabric image has been analyzed successfully.
+        </p>
+
+        <img src="{{ image }}" alt="Detected Fabric">
+
+        <br><br>
+
+        <a href="/" class="back-btn">
+            Detect Another Image
+        </a>
+
+    </div>
+
+</body>
+
+</html>
